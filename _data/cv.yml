@@ -28,10 +28,16 @@
 - title: Work experience
   type: time_table
   contents:
+    - title: FWO Post-doctoral researcher
+      institution: <a href="https://ugent.be">Ghent University</a> and <a href="https://www.vliz.be">Flanders Marine Institute</a>
+      location: Ostend, Belgium
+      year: 2025-now
+      description:
+        - Researching the use of LLMs to improve embedding spaces for underwater soundscape monitoring
     - title: Post-doctoral researcher
       institution: <a href="https://www.vliz.be">Flanders Marine Institute</a>
       location: Ostend, Belgium
-      year: 2024-now
+      year: 2024-2025
       description:
         - Developing open source tools for marine bioacoustics analysis
     - title: PhD underwater acoustics researcher
