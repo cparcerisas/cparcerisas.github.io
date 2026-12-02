@@ -28,7 +28,8 @@
   url = {https://www.sciencedirect.com/science/article/pii/S1574954126002815},
   urldate = {2026-11-25},
   abstract = {Passive acoustic monitoring (PAM) can be used to detect and classify marine fauna sounds, providing a powerful, non-invasive tool for studying animal presence and behaviour across various temporal and spatial scales, offering unique insights into marine ecosystems. The use of PAM specifically for fish is currently limited by the intense manual effort to annotate the audio data. While deep learning has enabled automated PAM data processing in bird and marine mammal studies, these approaches depend on large annotated training datasets. Such datasets are not available for most fish species, especially in temperate waters where sounds are less frequent and harder to detect and identify. Therefore, this study evaluates an Agile Modelling workflow that incorporates a human-in-the-loop approach to efficiently train sound detectors with minimal effort. Previously applied to birds and reef sounds, we assess its applicability in two temperate marine environments, markedly different from prior test cases. The workflow allows for models to be trained in under two hours with no other initial training data than one example of the target sound. The detectors trained were evaluated against manually annotated datasets. Results show that the Agile Modelling workflow can effectively train models for detecting rare and putative fish sounds, significantly reducing annotation time. Different strategies were compared to offer practical guidelines and highlight method limitations. This approach enables quicker model development, promotes the sharing of annotated datasets, and could accelerate the broader adoption of automated fish PAM. Ultimately, such tools support improved monitoring, understanding and conservation of marine ecosystems.},
-  keywords = {Active learning,Deep learning,Fish sounds,North Sea,Passive Acoustic Monitoring,Underwater acoustics}
+  keywords = {Active learning,Deep learning,Fish sounds,North Sea,Passive Acoustic Monitoring,Underwater acoustics}, 
+  selected = true
 }
 
 @article{calongeRevisedClustersAnnotated2024,
@@ -125,7 +126,8 @@
   urldate = {2026-03-10},
   abstract = {The marine world is an acoustic world that has become noisier with the increasing diversity and intensity of human activities at sea. The harbour porpoise (Phocoena phocoena) is one of the best-studied cetaceans regarding hearing and responses to human-made underwater sound. The species is most sensitive to high frequencies, yet most impact studies have focused on relatively low-frequency sources. As such, the effects of high-frequency sonar – including echosounders – remain largely unstudied, despite their widespread use on vessels for depth sounding, fish or object detection, and seabed mapping. We investigated the effects of scientific echosounder use on harbour porpoises in the southern part of the North Sea using 13 deployments of multi-sensor moorings equipped with an echosounder, acoustic cetacean logger, and a hydrophone. Moorings operated for an average of 57 days, with split-beam scientific echosounders active for an average of 51 days, transmitting for 10~min every hour (5~min at 70~kHz, followed by 5~min at either 185–255~kHz or again at 70~kHz). Porpoise acoustic presence was continuously monitored using C/F-PODs and additionally validated with hydrophone detections at four of the locations. Across all 13 sites, detections declined by 65–79~\% during echosounder transmissions and returned to typical levels within ∼30~min after the echosounder stopped pinging. Despite this relatively quick recovery, there was no indication of habituation, as responses did not diminish across observation periods over six weeks of hourly exposure. Spatial effects appeared local, as no deterrent effect was observed at 2.5~km from the source. These findings have important implications for studies that investigate both harbour porpoise and fish presence to understand predator-prey interactions. In addition, they raise concern about the potentially cumulative impact on sensitive cetaceans from the wide use of relatively high-frequency sonar in offshore practices.},
   keywords = {Deterrence,Disturbance,Echosounder,Harbour porpoise,Noise pollution,Sonar},
-  file = {C:\Users\cleap\Zotero\storage\LMAQF343\S0269749125019438.html}
+  file = {C:\Users\cleap\Zotero\storage\LMAQF343\S0269749125019438.html},
+  selected = true
 }
 
 @misc{parcerisasAcousticSalientEvent2024,
@@ -142,18 +144,6 @@
   date = {2024},
   doi = {10.14284/659},
   url = {https://www.vliz.be/en/imis?module=dataset&dasid=8520}
-}
-
-@unpublished{parcerisasBioDCASEStandardisedData2026,
-  title = {{{BioDCASE}}: {{Towards}} Standardised Data Challenges Supporting Robust Development of {{ML}} Models for Underwater Acoustic Event Detection},
-  shorttitle = {{{BioDCASE}}},
-  author = {Parcerisas, C. and Jean-Labadye, L. and Schall, E. and Dubus, G. and Carvaillo, P. and Miller, B. and Moummad, I. and Cazau, D.},
-  date = {2026},
-  url = {https://marineinfo.org/doc/publication/440932},
-  urldate = {2026-11-25},
-  abstract = {VLIZ - Integrated Marine Informations System - IMIS},
-  langid = {english},
-  file = {C:\Users\cleap\Zotero\storage\WIHCBHRT\440932.html}
 }
 
 @misc{parcerisasBroadbandAcousticNetwork2021,
@@ -201,15 +191,6 @@
   file = {C:\Users\cleap\Zotero\storage\CDFQXF6X\Parcerisas et al. - 2023 - CLUSTERING, CATEGORIZING, AND MAPPING OF SHALLOW C.pdf}
 }
 
-@unpublished{parcerisasDetectingClusteringUnknown2024,
-  title = {Detecting and Clustering Unknown Sound Events Using Transfer Learning for Marine Soundscape Analysis},
-  author = {Parcerisas, Clea and Schall, Elena and Botteldooren, Dick and Devos, Paul and Debusschere, Elisabeth},
-  date = {2024-06},
-  url = {https://icua2024.org/},
-  eventtitle = {{{ICUA}}},
-  venue = {Bath}
-}
-
 @article{parcerisasMachineLearningEfficient2024,
   title = {Machine Learning for Efficient Segregation and Labeling of Potential Biological Sounds in Long-Term Underwater Recordings},
   author = {Parcerisas, Clea and Schall, Elena and family=Velde, given=Kees, prefix=te, useprefix=true and Botteldooren, Dick and Devos, Paul and Debusschere, Elisabeth},
@@ -225,16 +206,8 @@
   abstract = {Studying marine soundscapes by detecting known sound events and quantifying their spatio-temporal patterns can provide ecologically relevant information. However, the exploration of underwater sound data to find and identify possible sound events of interest can be highly time-intensive for human analysts. To speed up this process, we propose a novel methodology that first detects all the potentially relevant acoustic events and then clusters them in an unsupervised way prior to manual revision. We demonstrate its applicability on a short deployment. To detect acoustic events, a deep learning object detection algorithm from computer vision (YOLOv8) is re-trained to detect any (short) acoustic event. This is done by converting the audio to spectrograms using sliding windows longer than the expected sound events of interest. The model detects any event present on that window and provides their time and frequency limits. With this approach, multiple events happening simultaneously can be detected. To further explore the possibilities to limit the human input needed to create the annotations to train the model, we propose an active learning approach to select the most informative audio files in an iterative manner for subsequent manual annotation. The obtained detection models are trained and tested on a dataset from the Belgian Part of the North Sea, and then further evaluated for robustness on a freshwater dataset from major European rivers. The proposed active learning approach outperforms the random selection of files, both in the marine and the freshwater datasets. Once the events are detected, they are converted to an embedded feature space using the BioLingual model, which is trained to classify different (biological) sounds. The obtained representations are then clustered in an unsupervised way, obtaining different sound classes. These classes are then manually revised. This method can be applied to unseen data as a tool to help bioacousticians identify recurrent sounds and save time when studying their spatio-temporal patterns. This reduces the time researchers need to go through long acoustic recordings and allows to conduct a more targeted analysis. It also provides a framework to monitor soundscapes regardless of whether the sound sources are known or not.},
   langid = {english},
   keywords = {clustering,object detection,soundscape,Transfer Learning,underwater sound,Unknown sounds},
-  file = {C:\Users\cleap\Zotero\storage\BAX85R8D\Parcerisas et al. - 2024 - Machine learning for efficient segregation and lab.pdf}
-}
-
-@unpublished{parcerisasNewDeepLearning2024,
-  title = {A New Deep Learning Model Evaluated on the {{Antarctic}} Benchmark for Baleen Whale Calls},
-  author = {Parcerisas, Clea and Kaya, Idil Ilgaz and Devos, Paul and Debusschere, Elisabeth and Schall, Elena},
-  date = {2024-06},
-  url = {https://www.dclde2024.com},
-  eventtitle = {{{DCLDE}}},
-  venue = {Rotterdam}
+  file = {C:\Users\cleap\Zotero\storage\BAX85R8D\Parcerisas et al. - 2024 - Machine learning for efficient segregation and lab.pdf}, 
+  selected = true
 }
 
 @conference{parcerisasStudyingSoundscapeShallow2023,
@@ -254,15 +227,6 @@
   isbn = {978-3-031-10417-6},
   langid = {english},
   file = {C:\Users\cleap\Zotero\storage\LS93LDXX\Parcerisas et al. - 2023 - Studying the Soundscape of Shallow and Heavy Used .pdf}
-}
-
-@unpublished{parcerisasUsingCNNClassifiers2023,
-  title = {Using {{CNN}} Classifiers as Underwater Sound Source Detectors: Learning about Noise.},
-  author = {Parcerisas, Clea and Kaya, Idil Ilgaz and Botteldooren, Dick and Devos, Paul and Debusschere, Elisabeth and Schall, Elena},
-  date = {2023-05},
-  url = {https://2023.oceanoise.com/},
-  eventtitle = {{{OCEANOISE}}},
-  venue = {Vilanova i la Geltru, Spain}
 }
 
 @article{reybaqueroComparisonTwoSoundscapes2021,
@@ -349,7 +313,8 @@
   abstract = {Settlement is a critical period in the life cycle of marine invertebrates with a planktonic larval stage. For reef-building invertebrates such as oysters and corals, settlement rates are predictive for long-term reef survival. Increasing evidence suggests that marine invertebrates use information from ocean soundscapes to inform settlement decisions. Sessile marine invertebrates with a planktonic stage are particularly reliant on environmental cues to direct them to ideal habitats. As gregarious settlers, oysters prefer to settle amongst members of the same species. It has been hypothesized that oyster larvae from species Crassostrea virginica and Ostrea angasi use distinct conspecific oyster reef sounds to navigate to ideal habitats. In controlled laboratory experiments we exposed Pacific Oyster Magallana gigas larvae to anthropogenic sounds from conspecific oyster reefs, vessels, combined reef-vessel sounds as well as off-reef and no speaker controls. Our findings show that sounds recorded at conspecific reefs induced higher percentages of settlement by about 1.44 and 1.64 times compared to off-reef and no speaker controls, respectively. In contrast, the settlement~increase compared to the no speaker control was non-significant for vessel sounds (1.21 fold), combined reef-vessel sounds (1.30 fold), and off-reef sounds (1.18 fold). This study serves as a foundational stepping stone for exploring larval sound feature preferences within this species.},
   langid = {english},
   keywords = {Larvae settlement,Noise pollution,Oyster reef ecology,Settlement cue,Soundscapes,Underwater noise},
-  file = {C:\Users\cleap\Zotero\storage\PNPYDSS8\Schmidlin et al. - 2024 - Comparison of the effects of reef and anthropogeni.pdf}
+  file = {C:\Users\cleap\Zotero\storage\PNPYDSS8\Schmidlin et al. - 2024 - Comparison of the effects of reef and anthropogeni.pdf}, 
+  selected = true
 }
 
 @misc{schmidlinSoundPlaybackFiles2024,
